@@ -19,3 +19,5 @@ _Variation among spotted coralroot orchids_
 1. iClicker cloud or similar (Quizlet?) > Google forms; kahoot - https://kahoot.com/
 2. PowerPoint + projector 
 3. Handouts of orchid anatomy/worksheet 
+
+[Continue to next step](https://github.com/barrettlab/Corallorhiza-maculata-Genomics-Module-1/wiki/Pre-assessment:-Write-everything-you-know-about-the-human-genome-(1-2-minutes))
