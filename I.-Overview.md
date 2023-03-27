@@ -1,4 +1,4 @@
-## Welcome to the Corallorhiza-maculata-Genomics-Module-1 wiki!
+# Welcome to the Corallorhiza-maculata-Genomics-Module-1 wiki!
 
 
 ![Cormac1](https://user-images.githubusercontent.com/35808703/228034395-5d4a34c6-dc4b-4c55-bcd5-c4ff4a730fca.png)
